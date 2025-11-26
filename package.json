@@ -1,0 +1,41 @@
+{
+  "name": "sprints-2-3-pb-aws-maio",
+  "version": "1.0.0",
+  "description": "### site escolhido: https://jovemnerd.com.br",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Compass-pb-aws-2025-MAIO/sprints-2-3-pb-aws-maio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Compass-pb-aws-2025-MAIO/sprints-2-3-pb-aws-maio/issues"
+  },
+  "homepage": "https://github.com/Compass-pb-aws-2025-MAIO/sprints-2-3-pb-aws-maio#readme",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.832.0",
+    "aws-sdk": "^2.1692.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-async-handler": "^1.2.0",
+    "express-rate-limit": "^7.5.0",
+    "fs": "^0.0.1-security",
+    "helmet": "^8.1.0",
+    "https": "^1.0.0",
+    "morgan": "^1.10.0",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

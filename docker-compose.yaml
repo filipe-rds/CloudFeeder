@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    image: cloudfeeder:latest
+    ports:
+      - "443:443"
+    restart: unless-stopped
